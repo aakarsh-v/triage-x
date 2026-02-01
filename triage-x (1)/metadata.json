@@ -1,0 +1,10 @@
+
+{
+  "name": "TRIAGE-X",
+  "description": "An intelligent patient triage and queue optimization system that uses AI to prioritize patients based on medical urgency rather than arrival time.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
